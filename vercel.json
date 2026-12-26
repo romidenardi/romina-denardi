@@ -1,6 +1,24 @@
 {
   "redirects": [
-    { "source": "/en", "destination": "/" },
-    { "source": "/en/:ruta*", "destination": "/:ruta*" }
+    {
+      "source": "/en",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/(.*)",
+      "destination": "/$1",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/09/Romina-Denardi-CV-2026-resumido-2.pdf",
+      "destination": "/cv/romina-denardi-cv-es.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/2026/09/Romina-Denardi-CV-2026-short-version-2.pdf",
+      "destination": "/cv/romina-denardi-cv-en.pdf",
+      "permanent": false
+    }
   ]
 }
