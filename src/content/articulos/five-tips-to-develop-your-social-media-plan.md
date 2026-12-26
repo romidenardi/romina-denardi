@@ -1,10 +1,10 @@
 ---
-titulo: "Five tips to develop your social media plan"
+titulo: Five tips to develop your social media plan
 fecha: 2024-10-05
-idioma: "en"
-resumen: "How to choose your platforms, plan your content and adapt your tone to each audience."
-imagen: "/img/articulos/five-tips-to-develop-your-social-media-plan.png"
-imagenAlt: "persona creando contenido para redes sociales"
+idioma: en
+resumen: How to choose your platforms, plan your content and adapt your tone to each audience.
+imagen: /img/articulos/five-tips-to-develop-your-social-media-plan.png
+imagenAlt: Person creating content for social media
 borrador: false
 ---
 
