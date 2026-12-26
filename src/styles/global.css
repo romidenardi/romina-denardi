@@ -1,0 +1,82 @@
+/* Colores: cambiá acá y cambia todo el sitio */
+:root {
+  color-scheme: light;
+  --papel: #ffffff;
+  --lavanda: #e6defa;
+  --media: #c4b2f0;
+  --violeta: #5a32b8;
+  --tinta: #24163f;
+  --suave: #5d5177;
+  --linea: #d9d0ee;
+  --sobre: #ffffff;
+}
+/* Los mismos colores para quienes usan modo oscuro */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --papel: #17102a;
+    --lavanda: #251a44;
+    --media: #45317a;
+    --violeta: #c3adff;
+    --tinta: #f1ecfd;
+    --suave: #b9aed3;
+    --linea: #3b2c62;
+    --sobre: #17102a;
+  }
+}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 16px/1.65 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Advent Pro",Montserrat,sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,46px)}p{margin:0;max-width:62ch}img{max-width:100%;display:block}
+a{color:var(--violeta);text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:3px solid var(--violeta);outline-offset:3px;border-radius:4px}
+.banda{padding:clamp(56px,8vw,112px) max(5vw,20px)}.caja{max-width:1160px;margin:auto}
+.boton{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:24px;border:2px solid var(--violeta);font-weight:600;text-decoration:none}
+.boton.lleno{background:var(--violeta);color:var(--sobre)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+header{position:sticky;top:0;z-index:5;background:var(--lavanda);padding:0 max(5vw,20px)}
+header .caja{display:flex;align-items:center;justify-content:space-between;gap:8px 28px;min-height:68px;flex-wrap:wrap}
+.marca{font:700 25px "Advent Pro",sans-serif;color:var(--tinta);text-decoration:none}
+nav{display:flex;gap:4px 24px;flex-wrap:wrap}nav a{color:var(--tinta);text-decoration:none;font-weight:500;font-size:15px;padding:11px 0}nav a:hover{color:var(--violeta);text-decoration:underline}
+@media(max-width:620px){header{position:static}header .caja{padding:14px 0 4px;gap:2px}nav{width:100%;max-width:400px;justify-content:space-between;gap:0 8px}nav a{font-size:14px;padding:10px 0}html{scroll-padding-top:16px}}
+
+#inicio{background:var(--lavanda);padding-block:clamp(28px,5vw,64px) clamp(48px,7vw,96px)}
+#inicio .caja{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,5vw,72px);align-items:center}
+h1{font-size:clamp(38px,5.4vw,62px)}#inicio p{font-size:18px;margin:22px 0 30px;max-width:48ch}
+.acciones{display:flex;flex-wrap:wrap;gap:12px}
+.dibujo{position:relative;max-width:520px;width:100%;margin:auto}.dibujo svg{display:block;width:100%;height:auto}
+.dibujo img{position:absolute;left:4%;bottom:0;width:41%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50% 50% 50% 8%;border:6px solid var(--lavanda)}
+@media(max-width:760px){#inicio .caja{grid-template-columns:minmax(0,1fr)}.dibujo{max-width:400px}}
+
+.intro{margin-top:14px;color:var(--suave)}
+.proyecto{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4.5vw,64px);align-items:center;margin-top:clamp(44px,6vw,80px)}
+.proyecto:nth-of-type(even) .marco{order:2}
+.marco{background:var(--lavanda);border-radius:20px;padding:clamp(14px,2.6vw,32px)}.marco img{border-radius:8px;width:100%;height:auto}
+.proyecto h3{font-size:clamp(28px,3.2vw,36px)}.proyecto p{margin-top:14px}
+.proyecto .tec{font-size:14px;font-weight:500;color:var(--suave)}.enlaces{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:10px}.enlaces a{font-weight:600;padding:10px 0}
+@media(max-width:760px){.proyecto{grid-template-columns:minmax(0,1fr)}.proyecto:nth-of-type(even) .marco{order:0}.proyecto+.proyecto{margin-top:104px}}
+
+#experiencia{background:var(--lavanda)}#experiencia .caja{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,6vw,88px)}
+#experiencia .texto p{margin-top:18px}.cv{margin-top:28px}
+.puestos{list-style:none;margin:0;padding:0}.puestos li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:4px 24px;padding:20px 0;border-top:1px solid var(--media)}.puestos li:last-child{border-bottom:1px solid var(--media)}
+.puestos time{font-weight:600;color:var(--violeta);font-size:15px}.puestos h3{font-size:23px}.puestos p{font-size:15px;margin-top:4px}
+@media(max-width:820px){#experiencia .caja{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.puestos li{grid-template-columns:minmax(0,1fr)}}
+
+.cabeza{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}
+.filtro{display:flex;gap:8px;flex-wrap:wrap}.filtro button{font:600 15px Montserrat,sans-serif;min-height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--media);background:none;color:var(--tinta);cursor:pointer}.filtro button[aria-pressed=true]{background:var(--violeta);border-color:var(--violeta);color:var(--sobre)}
+.notas{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:0 44px}
+.notas li{border-top:1px solid var(--linea);padding:22px 0 28px}.notas li[hidden]{display:none}.notas span{font-size:14px;color:var(--suave)}.notas h3{font-size:24px;margin-top:6px}.notas a{color:var(--tinta);text-decoration:none}.notas a:hover{color:var(--violeta);text-decoration:underline}.notas p{font-size:15px;margin-top:8px;color:var(--suave)}
+
+#contacto{background:var(--violeta);color:var(--sobre)}#contacto .caja{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px clamp(28px,6vw,88px);align-items:end}
+#contacto p{margin:16px 0 24px;font-size:18px}#contacto a{color:inherit}.mail{font:700 clamp(23px,3.6vw,38px) "Advent Pro",sans-serif;overflow-wrap:anywhere}
+.redes{list-style:none;margin:0;padding:0}.redes a{display:flex;justify-content:space-between;padding:14px 0;border-top:1px solid;font-weight:600;text-decoration:none}.redes a:hover{text-decoration:underline}
+#contacto a:focus-visible{outline-color:currentColor}
+footer{padding:26px max(5vw,20px);font-size:14px;color:var(--suave)}footer p{max-width:1160px;margin:auto}
+@media(max-width:700px){#contacto .caja{grid-template-columns:minmax(0,1fr)}}
+
+/* Página de un artículo */
+.articulo{max-width:720px;margin:auto}.articulo h1{font-size:clamp(34px,5vw,52px);margin-top:12px}.articulo .dato{font-size:14px;color:var(--suave)}
+.articulo .foto{border-radius:16px;margin-top:32px;width:100%;height:auto}.cuerpo{margin-top:32px;font-size:17px}.cuerpo p,.cuerpo ul,.cuerpo ol{margin:0 0 20px}.cuerpo h2,.cuerpo h3{margin:36px 0 12px}.cuerpo h2{font-size:32px}.cuerpo h3{font-size:25px}.cuerpo img{border-radius:12px;height:auto}.cuerpo blockquote{margin:0 0 20px;padding:18px 22px;background:var(--lavanda);border-radius:12px}.cuerpo blockquote p:last-child{margin:0}
+.volver{display:inline-block;font-weight:600;padding:10px 0}.mas{margin-top:28px}

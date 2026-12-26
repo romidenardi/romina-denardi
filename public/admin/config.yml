@@ -1,0 +1,65 @@
+# Panel de carga (Sveltia CMS). Los nombres de los campos tienen que coincidir con src/content.config.ts
+backend:
+  name: github
+  repo: romidenardi/romina-denardi   # usuario/repositorio
+  branch: main
+  auth_methods: [token]            # se entra con un token de GitHub
+
+site_url: https://rominadenardi.com.ar
+media_folder: public/img/articulos
+public_folder: /img/articulos
+
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+  - name: articulos
+    label: Artículos
+    label_singular: Artículo
+    folder: src/content/articulos
+    create: true
+    extension: md
+    format: yaml-frontmatter
+    summary: '{{titulo}}'
+    sortable_fields: [fecha, titulo]
+    fields:
+      - { name: titulo, label: Título, widget: string }
+      - { name: fecha, label: Fecha, widget: datetime, type: date, format: YYYY-MM-DD }
+      - name: idioma
+        label: Idioma
+        widget: select
+        default: es
+        options:
+          - { label: Español, value: es }
+          - { label: Inglés, value: en }
+      - { name: resumen, label: Resumen, widget: text, hint: 'Una o dos oraciones, en el idioma del artículo. Aparece en el listado y en Google.' }
+      - { name: imagen, label: Imagen, widget: image, required: false }
+      - { name: imagenAlt, label: Descripción de la imagen, widget: string, required: false, hint: Para quienes usan lector de pantalla. }
+      - { name: borrador, label: Borrador (no se publica), widget: boolean, default: false }
+      - { name: body, label: Texto, widget: markdown }
+
+  - name: proyectos
+    label: Proyectos
+    label_singular: Proyecto
+    folder: src/content/proyectos
+    create: true
+    extension: md
+    format: yaml-frontmatter
+    summary: '{{titulo}}'
+    media_folder: /public/img/proyectos
+    public_folder: /img/proyectos
+    fields:
+      - { name: titulo, label: Nombre, widget: string }
+      - { name: orden, label: Orden, widget: number, value_type: int, min: 1 }
+      - { name: imagen, label: Captura, widget: image }
+      - { name: imagenAlt, label: Descripción de la captura, widget: string }
+      - { name: tecnologias, label: Tecnologías, widget: string }
+      - name: enlaces
+        label: Enlaces
+        widget: list
+        required: false
+        fields:
+          - { name: texto, label: Texto, widget: string }
+          - { name: url, label: Dirección, widget: string }
+      - { name: body, label: Descripción, widget: markdown }

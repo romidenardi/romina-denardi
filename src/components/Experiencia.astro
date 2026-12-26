@@ -1,0 +1,15 @@
+---
+import { experiencia, cvEs, cvEn } from '../datos.js';
+---
+<section class="banda" id="experiencia"><div class="caja">
+  <div class="texto"><h2>Experiencia en comunicación</h2>
+    <p>Trabajé en empresas, en una cooperativa, en una entidad empresaria y en mi propia agencia, y fui docente universitaria. En todos esos lugares hice algo parecido: escuchar, ordenar y explicar.</p>
+    <p>Programar me dio otra forma de pensar la comunicación: entender cómo se construyen las herramientas digitales y ordenar procesos para que cualquier persona pueda seguirlos.</p>
+    <div class="acciones cv"><a class="boton lleno" href={cvEs} download>CV en español</a><a class="boton" href={cvEn} download>CV en inglés</a></div>
+  </div>
+  <ul class="puestos">
+    {experiencia.map((e) => (
+      <li><time>{e.anios}</time><div><h3>{e.lugar}</h3><p>{e.detalle}</p></div></li>
+    ))}
+  </ul>
+</div></section>

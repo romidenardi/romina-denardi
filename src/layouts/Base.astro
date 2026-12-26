@@ -1,0 +1,36 @@
+---
+import '../styles/global.css';
+const {
+  titulo = 'Romina Denardi',
+  descripcion = 'Romina Denardi: comunicación, análisis funcional y producto digital. Proyectos, experiencia y artículos.',
+  idioma = 'es',
+  imagen = '/img/romina.jpg',
+} = Astro.props;
+const url = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang={idioma}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titulo}</title>
+    <meta name="description" content={descripcion} />
+    <link rel="canonical" href={url} />
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:url" content={url} />
+    <meta property="og:image" content={new URL(imagen, Astro.site)} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Advent+Pro:wght@600;700&family=Montserrat:wght@400;500;600&display=swap" />
+  </head>
+  <body>
+    <header><div class="caja">
+      <a class="marca" href="/">Romina Denardi</a>
+      <nav aria-label="Principal"><a href="/#proyectos">Proyectos</a><a href="/#experiencia">Experiencia</a><a href="/#articulos">Artículos</a><a href="/#contacto">Contacto</a></nav>
+    </div></header>
+    <main><slot /></main>
+    <footer><p>© {new Date().getFullYear()} Romina Denardi. Rafaela, Santa Fe, Argentina.</p></footer>
+  </body>
+</html>

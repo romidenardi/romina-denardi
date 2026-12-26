@@ -1,0 +1,38 @@
+---
+import { getCollection } from 'astro:content';
+import { fechaLarga } from '../datos.js';
+const { cantidad } = Astro.props;
+const todos = (await getCollection('articulos', ({ data }) => !data.borrador))
+  .sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf());
+const lista = cantidad ? todos.slice(0, cantidad) : todos;
+const Titulo = cantidad ? 'h2' : 'h1';
+---
+<section class="banda" id="articulos"><div class="caja">
+  <div class="cabeza">
+    <div><Titulo>Artículos</Titulo><p class="intro">Notas institucionales y textos sobre comunicación digital.</p></div>
+    <div class="filtro" role="group" aria-label="Filtrar por idioma">
+      <button type="button" data-f="" aria-pressed="true">Todos</button>
+      <button type="button" data-f="es" aria-pressed="false">Español</button>
+      <button type="button" data-f="en" aria-pressed="false">Inglés</button>
+    </div>
+  </div>
+  <ul class="notas">
+    {lista.map(({ id, data }) => (
+      <li data-l={data.idioma}>
+        <span>{fechaLarga(data.fecha)}, {data.idioma === 'en' ? 'en inglés' : 'en español'}</span>
+        <h3 lang={data.idioma}><a href={`/${id}/`}>{data.titulo}</a></h3>
+        <p lang={data.idioma}>{data.resumen}</p>
+      </li>
+    ))}
+  </ul>
+  {todos.length > lista.length && <p class="mas"><a class="boton" href="/articulos/">Ver todos los artículos</a></p>}
+</div></section>
+
+<script>
+  const botones = document.querySelectorAll<HTMLButtonElement>('.filtro button');
+  const notas = document.querySelectorAll<HTMLElement>('.notas li');
+  botones.forEach((boton) => boton.addEventListener('click', () => {
+    botones.forEach((b) => b.setAttribute('aria-pressed', String(b === boton)));
+    notas.forEach((n) => { n.hidden = !!boton.dataset.f && n.dataset.l !== boton.dataset.f; });
+  }));
+</script>

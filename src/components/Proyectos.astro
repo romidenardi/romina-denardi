@@ -1,0 +1,20 @@
+---
+import { getCollection, render } from 'astro:content';
+const lista = (await getCollection('proyectos')).sort((a, b) => a.data.orden - b.data.orden);
+const proyectos = await Promise.all(lista.map(async (p) => ({ ...p.data, Texto: (await render(p)).Content })));
+---
+<section class="banda" id="proyectos"><div class="caja">
+  <h2>Proyectos de desarrollo</h2>
+  <p class="intro">Sistemas que pensé, diseñé y programé.</p>
+  {proyectos.map(({ titulo, imagen, imagenAlt, tecnologias, enlaces, Texto }) => (
+    <article class="proyecto">
+      <div class="marco"><img src={imagen} alt={imagenAlt} loading="lazy" /></div>
+      <div>
+        <h3>{titulo}</h3>
+        <Texto />
+        <p class="tec">{tecnologias}</p>
+        <div class="enlaces">{enlaces.map((e) => <a href={e.url}>{e.texto}</a>)}</div>
+      </div>
+    </article>
+  ))}
+</div></section>
