@@ -1,10 +1,10 @@
 ---
-titulo: "How digital revolution has changed the way we advertise"
+titulo: How digital revolution has changed the way we advertise
 fecha: 2024-09-24
-idioma: "en"
-resumen: "From painted walls to the digital age: a short history of how brands reach people."
-imagen: "/img/articulos/how-digital-revolution-has-changed-the-way-we-advertise.png"
-imagenAlt: "persona interactuando con un celular"
+idioma: en
+resumen: 'From painted walls to the digital age: a short history of how brands reach people.'
+imagen: /img/articulos/how-digital-revolution-has-changed-the-way-we-advertise.png
+imagenAlt: Person using a smartphone
 borrador: false
 ---
 
