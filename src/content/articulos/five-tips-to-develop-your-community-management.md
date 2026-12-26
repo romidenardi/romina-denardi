@@ -1,10 +1,10 @@
 ---
-titulo: "Five tips to develop your community management"
+titulo: Five tips to develop your community management
 fecha: 2024-10-05
-idioma: "en"
-resumen: "Five practical ways to listen to your audience, answer well and build a community around your brand."
-imagen: "/img/articulos/five-tips-to-develop-your-community-management.png"
-imagenAlt: "persona respondiendo un mensaje"
+idioma: en
+resumen: Five practical ways to listen to your audience, answer well and build a community around your brand.
+imagen: /img/articulos/five-tips-to-develop-your-community-management.png
+imagenAlt: Person replying to a message
 borrador: false
 ---
 
