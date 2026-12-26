@@ -8,7 +8,7 @@ export const cvEn = '/cv/romina-denardi-cv-en.pdf';
 export const experiencia = [
   { anios: '2021 - hoy', lugar: 'Centro Comercial e Industrial de Rafaela y la Región', detalle: 'Responsable de Comunicación Institucional. Estrategia de contenidos, prensa y coordinación de equipos creativos.' },
   { anios: '2017 - 2021', lugar: 'Voces Comunicación', detalle: 'Cofundadora. Estrategias a medida y capacitación para emprendedores, profesionales y pymes.' },
-  { anios: '2003 -2009 / 2011 - 2018', lugar: 'BZA Group', detalle: 'De pasante a jefa de Comunicaciones, y luego analista. Campañas digitales, prensa, aperturas de sucursales y comercio electrónico.' },
+  { anios: '2003 - 2009 y 2011 - 2018', lugar: 'BZA Group', detalle: 'De pasante a jefa de Comunicaciones, y luego analista. Campañas digitales, prensa, aperturas de sucursales y comercio electrónico.' },
   { anios: '2009 - 2011', lugar: 'Cooperativa Guillermo Lehmann', detalle: 'Encargada de Comunicaciones. Eventos, pautas y prensa.' },
   { anios: '2008 - 2019', lugar: 'Docencia en UCES', detalle: 'Publicidad, Periodismo de Investigación, Producción Periodística y Comunicación Periodística, en distintos períodos.' },
 ];

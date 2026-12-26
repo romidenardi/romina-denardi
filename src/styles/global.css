@@ -77,6 +77,6 @@ footer{padding:26px max(5vw,20px);font-size:14px;color:var(--suave)}footer p{max
 @media(max-width:700px){#contacto .caja{grid-template-columns:minmax(0,1fr)}}
 
 /* Página de un artículo */
-.articulo{max-width:720px;margin:auto}.articulo h1{font-size:clamp(34px,5vw,52px);margin-top:12px}.articulo .dato{font-size:14px;color:var(--suave)}
-.articulo .foto{border-radius:16px;margin-top:32px;width:100%;height:auto}.cuerpo{margin-top:32px;font-size:17px}.cuerpo p,.cuerpo ul,.cuerpo ol{margin:0 0 20px}.cuerpo h2,.cuerpo h3{margin:36px 0 12px}.cuerpo h2{font-size:32px}.cuerpo h3{font-size:25px}.cuerpo img{border-radius:12px;height:auto}.cuerpo blockquote{margin:0 0 20px;padding:18px 22px;background:var(--lavanda);border-radius:12px}.cuerpo blockquote p:last-child{margin:0}
+.articulo{max-width:720px;margin:auto}.articulo h1{font-size:clamp(34px,5vw,52px);margin-top:12px}.articulo .dato{font-size:14px;color:var(--suave);margin-top:14px}
+.articulo .foto{border-radius:16px;margin-top:32px;width:100%;height:auto}.cuerpo{margin-top:32px;font-size:17px}.cuerpo p,.cuerpo ul,.cuerpo ol{margin:0 0 20px}.cuerpo h2,.cuerpo h3{margin:36px 0 12px}.cuerpo h2{font-size:32px}.cuerpo h3{font-size:27px}.cuerpo h4,.cuerpo h5,.cuerpo h6{font:700 22px/1.15 "Advent Pro",Montserrat,sans-serif;margin:32px 0 10px}.cuerpo img{border-radius:12px;height:auto}.cuerpo blockquote{margin:0 0 20px;padding:18px 22px;background:var(--lavanda);border-radius:12px}.cuerpo blockquote p:last-child{margin:0}
 .volver{display:inline-block;font-weight:600;padding:10px 0}.mas{margin-top:28px}
